@@ -11,6 +11,7 @@ For my projects, I set up a lot of soft links with respect to the root directory
 1. `data/MIMIC3database/raw` -> `/u/flashscratch/d/datduong/MIMIC3database`
 2. `data/processed` -> '<YOUR SCRATCH>/MIMIC3database/processed`
 3. `data/MIMIC3EachPerson` -> `/u/flashscratch/d/datduong/MIMIC3EachPerson`
+The preprocessing details are found in these notebooks themselves.
 
 # Preprocessing Data
 There are a couple scripts/jupyter notebooks that do preprocessing. In particular, they are `MIMIC3_data_processing.ipynb` and `MIMIC3TimeseriesDataPreprocessing.ipynb`. To run these Juypter notebook, refer to the experiment section of the wiki. These will read files from the "raw" files(which are Dat's preprocessed code) into data files that are usable by this repo's code.
